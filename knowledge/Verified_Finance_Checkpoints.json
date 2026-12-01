@@ -1,0 +1,221 @@
+{
+  "case_date": "2026-07-14",
+  "source_status": "Recovered CSV transcription; see SOURCE_STATUS.md",
+  "transaction_count": 55,
+  "budget_line_count": 20,
+  "first_transaction_date": "2026-06-02",
+  "last_transaction_date": "2026-07-12",
+  "budget_cents": 45000000,
+  "paid_cents": 10656932,
+  "pending_cents": 2824947,
+  "recorded_total_cents": 13481879,
+  "budget_less_extract_cents": 31518121,
+  "forecast_to_complete": null,
+  "available_to_authorize": null,
+  "above_5000_ids": [
+    "TXN-9101",
+    "TXN-9102",
+    "TXN-9103",
+    "TXN-9117",
+    "TXN-9118",
+    "TXN-9142"
+  ],
+  "above_5000_total_cents": 6546190,
+  "original_signage_cents": 335154,
+  "signage_budget_cents": 1400000,
+  "conditional_signage_cents": 2031233,
+  "conditional_signage_excess_cents": 631233,
+  "conditional_signage_ids": {
+    "TXN-9101": "Signage",
+    "TXN-9116": "Signage",
+    "TXN-9104": "General contractor",
+    "TXN-9105": "Furniture"
+  },
+  "priority_ids": [
+    "TXN-9101",
+    "TXN-9102",
+    "TXN-9103",
+    "TXN-9104",
+    "TXN-9105",
+    "TXN-9116",
+    "TXN-9117",
+    "TXN-9118",
+    "TXN-9142"
+  ],
+  "meta_invoice_supported_correction": {
+    "id": "TXN-9129",
+    "invoice": "INV-23072",
+    "amount_cents": 171201,
+    "from": "Launch event",
+    "to": "Paid social",
+    "posting_approved": null
+  },
+  "lines": [
+    {
+      "Budget_Line": "General contractor",
+      "Category": "Buildout",
+      "Owner_Function": "Operations",
+      "Budgeted_USD": "78000.00",
+      "recorded_cents": 3282079,
+      "budget_less_recorded_cents": 4517921
+    },
+    {
+      "Budget_Line": "Fixtures & millwork",
+      "Category": "Buildout",
+      "Owner_Function": "Operations",
+      "Budgeted_USD": "41000.00",
+      "recorded_cents": 711095,
+      "budget_less_recorded_cents": 3388905
+    },
+    {
+      "Budget_Line": "Signage",
+      "Category": "Buildout",
+      "Owner_Function": "Operations",
+      "Budgeted_USD": "14000.00",
+      "recorded_cents": 335154,
+      "budget_less_recorded_cents": 1064846
+    },
+    {
+      "Budget_Line": "Permits & inspection",
+      "Category": "Buildout",
+      "Owner_Function": "Operations",
+      "Budgeted_USD": "9000.00",
+      "recorded_cents": 451296,
+      "budget_less_recorded_cents": 448704
+    },
+    {
+      "Budget_Line": "Furniture",
+      "Category": "Buildout",
+      "Owner_Function": "Operations",
+      "Budgeted_USD": "8000.00",
+      "recorded_cents": 381451,
+      "budget_less_recorded_cents": 418549
+    },
+    {
+      "Budget_Line": "Opening buy - focus SKUs",
+      "Category": "Inventory",
+      "Owner_Function": "Operations",
+      "Budgeted_USD": "80700.00",
+      "recorded_cents": 2311422,
+      "budget_less_recorded_cents": 5758578
+    },
+    {
+      "Budget_Line": "Opening buy - catalog SKUs",
+      "Category": "Inventory",
+      "Owner_Function": "Operations",
+      "Budgeted_USD": "29300.00",
+      "recorded_cents": 1100977,
+      "budget_less_recorded_cents": 1829023
+    },
+    {
+      "Budget_Line": "Paid social",
+      "Category": "Marketing",
+      "Owner_Function": "Marketing",
+      "Budgeted_USD": "32000.00",
+      "recorded_cents": 232578,
+      "budget_less_recorded_cents": 2967422
+    },
+    {
+      "Budget_Line": "Search",
+      "Category": "Marketing",
+      "Owner_Function": "Marketing",
+      "Budgeted_USD": "24000.00",
+      "recorded_cents": 1240356,
+      "budget_less_recorded_cents": 1159644
+    },
+    {
+      "Budget_Line": "Launch event",
+      "Category": "Marketing",
+      "Owner_Function": "Marketing",
+      "Budgeted_USD": "13000.00",
+      "recorded_cents": 396230,
+      "budget_less_recorded_cents": 903770
+    },
+    {
+      "Budget_Line": "Email & CRM",
+      "Category": "Marketing",
+      "Owner_Function": "Marketing",
+      "Budgeted_USD": "8000.00",
+      "recorded_cents": 345442,
+      "budget_less_recorded_cents": 454558
+    },
+    {
+      "Budget_Line": "Local partnerships",
+      "Category": "Marketing",
+      "Owner_Function": "Marketing",
+      "Budgeted_USD": "8000.00",
+      "recorded_cents": 273071,
+      "budget_less_recorded_cents": 526929
+    },
+    {
+      "Budget_Line": "Recruiting & job boards",
+      "Category": "People",
+      "Owner_Function": "HR",
+      "Budgeted_USD": "9000.00",
+      "recorded_cents": 364288,
+      "budget_less_recorded_cents": 535712
+    },
+    {
+      "Budget_Line": "Pre-opening payroll",
+      "Category": "People",
+      "Owner_Function": "HR",
+      "Budgeted_USD": "38000.00",
+      "recorded_cents": 663280,
+      "budget_less_recorded_cents": 3136720
+    },
+    {
+      "Budget_Line": "Training",
+      "Category": "People",
+      "Owner_Function": "HR",
+      "Budgeted_USD": "11000.00",
+      "recorded_cents": 582242,
+      "budget_less_recorded_cents": 517758
+    },
+    {
+      "Budget_Line": "Uniforms",
+      "Category": "People",
+      "Owner_Function": "HR",
+      "Budgeted_USD": "7000.00",
+      "recorded_cents": 146046,
+      "budget_less_recorded_cents": 553954
+    },
+    {
+      "Budget_Line": "POS hardware",
+      "Category": "Technology",
+      "Owner_Function": "Operations",
+      "Budgeted_USD": "11000.00",
+      "recorded_cents": 349585,
+      "budget_less_recorded_cents": 750415
+    },
+    {
+      "Budget_Line": "Network & install",
+      "Category": "Technology",
+      "Owner_Function": "Operations",
+      "Budgeted_USD": "6000.00",
+      "recorded_cents": 175657,
+      "budget_less_recorded_cents": 424343
+    },
+    {
+      "Budget_Line": "Software licenses",
+      "Category": "Technology",
+      "Owner_Function": "Operations",
+      "Budgeted_USD": "3000.00",
+      "recorded_cents": 139630,
+      "budget_less_recorded_cents": 160370
+    },
+    {
+      "Budget_Line": "Contingency reserve",
+      "Category": "Reserve",
+      "Owner_Function": "Finance",
+      "Budgeted_USD": "20000.00",
+      "recorded_cents": 0,
+      "budget_less_recorded_cents": 2000000
+    }
+  ],
+  "limitations": [
+    "Pending is not proof of approval or commitment",
+    "Open purchase orders and cost to complete not supplied",
+    "Four signage scenario moves require invoice descriptions",
+    "Matching totals do not establish byte identity with missing originals"
+  ]
+}

@@ -1,0 +1,21 @@
+Budget_Line,Category,Owner_Function,Budgeted_USD
+General contractor,Buildout,Operations,78000.00
+Fixtures & millwork,Buildout,Operations,41000.00
+Signage,Buildout,Operations,14000.00
+Permits & inspection,Buildout,Operations,9000.00
+Furniture,Buildout,Operations,8000.00
+Opening buy - focus SKUs,Inventory,Operations,80700.00
+Opening buy - catalog SKUs,Inventory,Operations,29300.00
+Paid social,Marketing,Marketing,32000.00
+Search,Marketing,Marketing,24000.00
+Launch event,Marketing,Marketing,13000.00
+Email & CRM,Marketing,Marketing,8000.00
+Local partnerships,Marketing,Marketing,8000.00
+Recruiting & job boards,People,HR,9000.00
+Pre-opening payroll,People,HR,38000.00
+Training,People,HR,11000.00
+Uniforms,People,HR,7000.00
+POS hardware,Technology,Operations,11000.00
+Network & install,Technology,Operations,6000.00
+Software licenses,Technology,Operations,3000.00
+Contingency reserve,Reserve,Finance,20000.00
