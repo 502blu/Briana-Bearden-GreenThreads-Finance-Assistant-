@@ -1,3 +1,5 @@
-# Actual live Project outputs belong here
+# Actual live Project outputs
 
-No live Project outputs have been collected yet. Do not rename the preparation-session examples to make them appear to be fresh Project runs. Follow ../LIVE_PROJECT_TESTS.md after installing the Project.
+- [N1 weekly-review excerpt](N1-weekly-review-excerpt.md): actual table pasted by the user and published with explicit permission. Visible numeric and coding checks pass; only an excerpt was supplied, so full N1 acceptance remains open.
+
+Other live runs are pending. Preparation-session examples are kept separately and must not be represented as fresh Project runs. Follow [the live test sheet](../LIVE_PROJECT_TESTS.md).
