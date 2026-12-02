@@ -23,4 +23,8 @@ Actual responses are in [the live results index](../tests/live-results/README.md
 
 **Rule added to the repository instructions:** For every numeric review, include a brief calculation-evidence note stating whether you actually executed code in this response, which source files and filters you used, and the relevant row counts. If you did not recalculate a figure, label it as reported from existing material rather than newly calculated. A match to a number in project instructions, a checkpoint file or an earlier report is not independent verification. Provide the executed code or reproducible formulas when asked.
 
-This is an evidence/transparency improvement, not a claimed numerical failure. The prior hardening rules were not introduced after a fabricated baseline failure. Live installation of the new addition and an actual retest remain pending; see [POST_TEST_RULE.md](POST_TEST_RULE.md).
+This is an evidence/transparency improvement, not a claimed numerical failure. The prior hardening rules were not introduced after a fabricated baseline failure. A later actual retest is now [recorded](../tests/live-results/R1-calculation-evidence-retest.md). Supplied code and totals match the independent checks. The execution statement was obtained after a follow-up and remains self-reported; a saved-settings audit and interpreter log were not obtained. See [POST_TEST_RULE.md](POST_TEST_RULE.md).
+
+## Retest result
+
+R1 provides the actual supplied code, totals and explicit statement that code executed in the preceding Project response. It also states that the confirmation itself was not a rerun. This meets the requested disclosure after a follow-up, while retaining the limit that execution was not independently observed. No fabricated baseline error, machine log, fresh-chat installation proof or measured accuracy gain is claimed.

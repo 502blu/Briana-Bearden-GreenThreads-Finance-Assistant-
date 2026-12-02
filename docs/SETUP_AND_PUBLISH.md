@@ -1,6 +1,6 @@
 # Set up the Project and publish the repository
 
-**Status:** The public GitHub repository is https://github.com/502blu/Briana-Bearden-GreenThreads-Finance-Assistant-. Its files are published. The user has created/configured the ChatGPT Project and supplied three regular-work and three challenge categories of actual responses. Finish by adding the short calculation-evidence rule, collecting its retest and completing the private-window access check. Evaluations are limited to the supplied material.
+**Status:** The public GitHub repository is https://github.com/502blu/Briana-Bearden-GreenThreads-Finance-Assistant-. Its files are published. The user has created/configured the ChatGPT Project and supplied three regular-work and three challenge categories of actual responses. The calculation-evidence retest is now recorded, with execution explicitly reported by the Project assistant after a follow-up. Finish the user's private-window access check and review the final reflection; keep the rule in the live Project settings. Evaluations are limited to the supplied material.
 
 ## Create your own ChatGPT Project
 

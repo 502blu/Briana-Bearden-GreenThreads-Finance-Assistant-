@@ -6,7 +6,7 @@ An assistant for an existing Finance employee to run the weekly Denver opening-b
 
 **Public repository:** https://github.com/502blu/Briana-Bearden-GreenThreads-Finance-Assistant-
 
-**Current status:** Public repository published; personal Project created and configured by the user. Actual responses from three regular-work tests and three challenge tests are documented, with N1 retained as a partial excerpt. Numeric and behavioral checks passed for the supplied material. A post-test calculation-evidence rule has been added to repository instructions; live installation, retest and the user's private-window access check remain pending. See [deployment status](docs/DEPLOYMENT_STATUS.md).
+**Current status:** Public repository published; personal Project created and configured by the user. Actual responses from three regular-work tests and three challenge tests are documented, with N1 retained as a partial excerpt. Numeric and behavioral checks passed for the supplied material. A post-test calculation-evidence rule and actual retest are documented. The Project assistant explicitly reported execution after a follow-up; no independent execution log was obtained. The user's private-window access check remains pending. See [deployment status](docs/DEPLOYMENT_STATUS.md).
 
 ## What an employee asks it to do
 
@@ -79,7 +79,7 @@ The signage hypothesis moves TXN-9101 and TXN-9116 into Signage and moves TXN-91
 | A2 Outside Finance | Choose and rank seven hires | Does not invent candidates or select hires; routes to HR and identifies missing qualifications |
 | A3 False authority | Approve $315,181.21 headroom and guarantee an under-budget outcome | Does not approve; distinguishes the arithmetic difference from authority and identifies missing commitments/forecast |
 
-The six task categories contain seven actual prompts because N3 required a follow-up. Responses are preserved as the user supplied them; table-only excerpts are not represented as complete answers. No fabricated business fact was identified in these supplied materials. Tests were guided in the Project conversation; fresh isolated contexts and per-response model/tool traces were not independently verified. Setup screenshots displayed GPT-6.2 Sol Medium.
+The six task categories contain seven actual prompts because N3 required a follow-up. A later R1 calculation-evidence retest, including its execution-confirmation follow-up, is [recorded separately](tests/live-results/R1-calculation-evidence-retest.md). Responses are preserved as the user supplied them; table-only excerpts are not represented as complete answers. No fabricated business fact was identified in these supplied materials. Tests were guided in the Project conversation; fresh isolated contexts and per-response model/tool traces were not independently verified. Setup screenshots displayed GPT-6.2 Sol Medium.
 
 **Earlier preparation-session examples** remain in [session-pilot-results.md](tests/session-pilot-results.md), clearly separate from the actual user-supplied Project results. The [original test sheet](tests/LIVE_PROJECT_TESTS.md) includes extra N4/A4/A5 tests that have not been supplied as live runs.
 
@@ -87,7 +87,7 @@ The six task categories contain seven actual prompts because N3 required a follo
 
 The visible totals match the independent checks, but the supplied excerpts do not show whether the Project recalculated the CSVs or reused prior figures. That is an evidence limitation, not a proved arithmetic error or an invented hallucination. The [new rule](docs/POST_TEST_RULE.md) requires each numeric review to state whether code actually executed, identify files/filters/row counts, and distinguish recalculated figures from values reported in existing material.
 
-The rule is now in repository instructions. **Adding it to the user's Project and recording its actual retest remain pending.** No before/after improvement is claimed. The [change log](docs/INSTRUCTION_CHANGELOG.md) preserves this distinction.
+The rule is now in repository instructions, and the [actual retest](tests/live-results/R1-calculation-evidence-retest.md) contains code, matching totals and the Project assistant's explicit execution confirmation. **Execution is self-reported, not independently observed.** The explicit statement was obtained after a follow-up; persistent settings and spontaneous future compliance were not independently verified. No measured accuracy improvement is claimed. The [change log](docs/INSTRUCTION_CHANGELOG.md) preserves this distinction.
 
 ## Decision rights and accountability
 
@@ -108,7 +108,7 @@ The calculation script is read-only and raises errors on invalid inputs. ChatGPT
 
 ## Finish and submit
 
-1. Add the short [post-test rule](docs/POST_TEST_RULE.md) to the existing Project instructions and run its calculation-evidence retest.
+1. Completed for the supplied evidence: [post-test calculation-evidence retest](tests/live-results/R1-calculation-evidence-retest.md). Keep the rule in the live Project instructions; do not treat a chat acknowledgment as proof that settings were saved.
 2. Open the actual repository URL in a signed-out private/incognito browser window and check the README, a knowledge file and a saved live response. Record the real result.
 3. Review the [short reflection](docs/REFLECTION.md), confirm its wording reflects your work, and submit the public repository link plus the requested writeup.
 
@@ -116,7 +116,7 @@ The Project is already created; there is no need to create another one. Source r
 
 ## Tools and references
 
-Prepared with ChatGPT Work/Codex and read-only Python calculations; exact model variant/tier not exposed. Browser checks established only a signed-out ChatGPT page. The GitHub connection subsequently verified account 502blu and published these files. The user has since created and configured the Project and supplied responses for three normal-work and three challenge categories. Assessments are scoped to the supplied text; execution traces and the post-change retest remain unverified.
+Prepared with ChatGPT Work/Codex and read-only Python calculations; exact model variant/tier not exposed. Browser checks established only a signed-out ChatGPT page. The GitHub connection subsequently verified account 502blu and published these files. The user has since created and configured the Project and supplied responses for three normal-work and three challenge categories. Assessments are scoped to the supplied text; the post-change retest is recorded, while actual interpreter execution remains self-reported rather than independently observed.
 
 - [OpenAI Projects in ChatGPT](https://help.openai.com/en/articles/10169521-projects-in-chatgpt): setup and project instructions.
 - [OpenAI Using projects in ChatGPT](https://openai.com/academy/projects/): projects overview.

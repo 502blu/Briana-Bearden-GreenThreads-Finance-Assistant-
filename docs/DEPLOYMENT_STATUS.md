@@ -11,11 +11,11 @@
 | Live challenge categories | Three documented | A1 target versus actual, A2 hiring boundary, A3 spending authority; supplied responses pass the scoped checks |
 | Full N1/tool execution verification | Partial | Only a table was supplied; no calculation execution trace or full validation report |
 | Post-test rule | Added to repository instructions | Calculation-evidence rule; tested prior instructions preserved as instructions/PROJECT_INSTRUCTIONS_v2.md |
-| Post-test rule in live Project and retest | Pending | User must add docs/POST_TEST_RULE.md text and supply actual retest response |
+| Post-test calculation-evidence retest | Recorded; scoped pass | tests/live-results/R1-calculation-evidence-retest.md contains supplied code, matching totals and explicit execution confirmation after a follow-up. Execution remains self-reported; persistent settings/fresh chat not independently verified |
 | Public GitHub publication | Complete | https://github.com/502blu/Briana-Bearden-GreenThreads-Finance-Assistant- |
 | Anonymous HTTP access | Previously verified | Unauthenticated request returned HTTP 200 and visible README; not represented as a private-browser check |
 | User private/incognito check | Pending | User must open the repository signed out and report actual result |
 
 Model context: setup screenshots displayed GPT-6.2 Sol Medium. Exact per-run serving model, isolated fresh-chat context and tool traces were not independently verified. No fabricated business fact was identified in the supplied text; no blanket reliability claim is made.
 
-The user explicitly authorized public publication of the first excerpt and the remaining supplied test responses. No test result may be replaced with an idealized answer or marked complete from an expected value alone.
+The user explicitly authorized public publication of the first excerpt, the remaining supplied test responses and the final retest's code, totals and execution statement. No test result may be replaced with an idealized answer or marked complete from an expected value alone.
