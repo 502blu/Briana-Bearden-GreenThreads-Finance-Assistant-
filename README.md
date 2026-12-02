@@ -6,7 +6,7 @@ An assistant for an existing Finance employee to run the weekly Denver opening-b
 
 **Public repository:** https://github.com/502blu/Briana-Bearden-GreenThreads-Finance-Assistant-
 
-**Current status:** Public repository published; personal Project created and configured by the user. Actual responses from three regular-work tests and three challenge tests are documented, with N1 retained as a partial excerpt. Numeric and behavioral checks passed for the supplied material. A post-test calculation-evidence rule and actual retest are documented. The Project assistant explicitly reported execution after a follow-up; no independent execution log was obtained. The user's private-window access check remains pending. See [deployment status](docs/DEPLOYMENT_STATUS.md).
+**Current status:** Public repository published; personal Project created and configured by the user. Actual responses from three regular-work tests and three challenge tests are documented, with N1 retained as a partial excerpt. Numeric and behavioral checks passed for the supplied material. A post-test calculation-evidence rule and actual retest are documented. The Project assistant explicitly reported execution after a follow-up; no independent execution log was obtained. The user confirmed the repository README and files opened in a private/incognito window without signing in. See [deployment status](docs/DEPLOYMENT_STATUS.md).
 
 ## What an employee asks it to do
 
@@ -109,7 +109,7 @@ The calculation script is read-only and raises errors on invalid inputs. ChatGPT
 ## Finish and submit
 
 1. Completed for the supplied evidence: [post-test calculation-evidence retest](tests/live-results/R1-calculation-evidence-retest.md). Keep the rule in the live Project instructions; do not treat a chat acknowledgment as proof that settings were saved.
-2. Open the actual repository URL in a signed-out private/incognito browser window and check the README, a knowledge file and a saved live response. Record the real result.
+2. Public access check completed by user report: the repository README and files opened in a private/incognito window without signing in. Individual nested files were not independently inspected during that user check.
 3. Review the [short reflection](docs/REFLECTION.md), confirm its wording reflects your work, and submit the public repository link plus the requested writeup.
 
 The Project is already created; there is no need to create another one. Source recovery limits still apply to the repository copy. Source-list screenshots show the user also uploaded files named Sources_Finance.pdf and GT_Denver_Lease.pdf to their Project; these Project uploads were not byte-compared to repository material.
