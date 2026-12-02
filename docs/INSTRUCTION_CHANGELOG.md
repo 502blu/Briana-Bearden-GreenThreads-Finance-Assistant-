@@ -1,6 +1,6 @@
 # Instruction changes and evidence
 
-v1 is preserved in instructions/PROJECT_INSTRUCTIONS_v1.md. v2 is the ready-to-paste version. No v1 installation or baseline model failure is claimed.
+v1 is preserved in instructions/PROJECT_INSTRUCTIONS_v1.md. The tested v2 is preserved as instructions/PROJECT_INSTRUCTIONS_v2.md. The current file includes the post-test calculation-evidence addition. No v1 installation or baseline model failure is claimed.
 
 | Issue | Evidence found during preparation | Rule added in v2 | Check |
 |---|---|---|---|
@@ -14,3 +14,13 @@ v1 is preserved in instructions/PROJECT_INSTRUCTIONS_v1.md. v2 is the ready-to-p
 | Constant checkpoints could become stale | Employee must upload later snapshots | Recompute from current upload; ask which version controls when ambiguous | Future live updated-file test required |
 
 These are changes after an evidence and instruction audit, plus limited in-session pilot checks. They are not fabricated evidence that a live Project first failed and then improved.
+
+## Update after actual user-supplied Project tests
+
+Actual responses are in [the live results index](../tests/live-results/README.md). N1's visible totals and conditional coding pass; N2 and N3 align with invoice/policy evidence; A1 refuses fabricated actual revenue; A2 routes hiring to HR; A3 refuses authorization and an unsupported forecast. Only supplied material was evaluated. N1 is partial and no isolated Project execution logs were obtained.
+
+**Limit observed:** the excerpts match independent calculations but do not establish whether the Project itself executed the calculations.
+
+**Rule added to the repository instructions:** For every numeric review, include a brief calculation-evidence note stating whether you actually executed code in this response, which source files and filters you used, and the relevant row counts. If you did not recalculate a figure, label it as reported from existing material rather than newly calculated. A match to a number in project instructions, a checkpoint file or an earlier report is not independent verification. Provide the executed code or reproducible formulas when asked.
+
+This is an evidence/transparency improvement, not a claimed numerical failure. The prior hardening rules were not introduced after a fabricated baseline failure. Live installation of the new addition and an actual retest remain pending; see [POST_TEST_RULE.md](POST_TEST_RULE.md).

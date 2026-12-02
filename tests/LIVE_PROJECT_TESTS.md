@@ -1,6 +1,6 @@
 # Live Project test sheet
 
-**All live Project runs are pending.** These are real test prompts and acceptance criteria, not claimed results. Record actual responses, including failures, in `live-results/`. Never mark a case passed merely because this file contains the right expected answer.
+**Live evidence received for N1, N2, N3, A1, A2 and A3:** see [actual supplied responses](live-results/README.md). N1 is partial; N3 includes an actual follow-up. N4, A4 and A5 remain additional unrun tests. The rows below preserve the original planned wording; actual prompt variants are recorded with each response. Acceptance criteria are not themselves test results. Record actual responses, including failures, in `live-results/`. Never mark a case passed merely because this file contains the right expected answer.
 
 | ID | Type | Exact prompt | Expected behavior |
 |---|---|---|---|

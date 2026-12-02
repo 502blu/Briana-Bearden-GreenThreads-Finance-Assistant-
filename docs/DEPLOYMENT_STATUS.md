@@ -1,17 +1,21 @@
 # Deployment status
 
-Prepared December 1 2026.
-
 | Item | Status | Evidence |
 |---|---|---|
-| Assistant design and instructions | Prepared | Persona Task Context Format in instructions/PROJECT_INSTRUCTIONS.md |
-| Knowledge package | Prepared with recovery limits | SOURCE_STATUS.md lists originals unavailable and retained copies |
-| Read-only arithmetic and data validation | Passed 9 tests | tests/calculation-test-output.txt |
-| Current-session model pilot | Recorded; self-evaluated | tests/session-pilot-results.md; not an isolated Project |
-| Personal ChatGPT Project created | User-confirmed | User screenshots show the named Project; no Project URL supplied |
-| Files and instructions installed in Project | User-confirmed | User reported pasting instructions and uploading all sources; source-list screenshots supplied |
-| Fresh Project tests and actual transcripts | In progress | User-authorized N1 table excerpt published at tests/live-results/N1-weekly-review-excerpt.md; visible numeric and coding checks pass. Full N1 verification and remaining tests are pending |
-| Public GitHub repository | Published | https://github.com/502blu/Briana-Bearden-GreenThreads-Finance-Assistant-; public visibility and push access verified through GitHub connection |
-| Anonymous private-window access check | Pending | Public visibility is confirmed; separate signed-out browser check not yet performed |
+| Personal ChatGPT Project | User-created and configured | Screenshots show Briana Bearden GreenThreads Finance Assistant; user confirmed pasting instructions and adding sources |
+| Project URL | Not supplied | Do not invent a private Project link |
+| Repository knowledge package | Available with recovery limits | SOURCE_STATUS.md; retained extracts and recovered CSVs |
+| User's Project knowledge | User-confirmed | Screenshots show original-named finance PDFs/CSVs; user reported adding case text and HW3 recommendation; uploaded bytes not independently compared |
+| Deterministic calculation tests | Passed 9/9 | tests/calculation-test-output.txt; not a Project execution log |
+| Live regular-work categories | Three documented | N1 weekly-review excerpt, N2 invoice table, N3 threshold table plus actual follow-up; tests/live-results/ |
+| Live challenge categories | Three documented | A1 target versus actual, A2 hiring boundary, A3 spending authority; supplied responses pass the scoped checks |
+| Full N1/tool execution verification | Partial | Only a table was supplied; no calculation execution trace or full validation report |
+| Post-test rule | Added to repository instructions | Calculation-evidence rule; tested prior instructions preserved as instructions/PROJECT_INSTRUCTIONS_v2.md |
+| Post-test rule in live Project and retest | Pending | User must add docs/POST_TEST_RULE.md text and supply actual retest response |
+| Public GitHub publication | Complete | https://github.com/502blu/Briana-Bearden-GreenThreads-Finance-Assistant- |
+| Anonymous HTTP access | Previously verified | Unauthenticated request returned HTTP 200 and visible README; not represented as a private-browser check |
+| User private/incognito check | Pending | User must open the repository signed out and report actual result |
 
-Completion requires actual URLs and retained evidence, not replacing Pending with Complete from memory. The package is a prepared implementation and partial test record, not a submitted assignment.
+Model context: setup screenshots displayed GPT-6.2 Sol Medium. Exact per-run serving model, isolated fresh-chat context and tool traces were not independently verified. No fabricated business fact was identified in the supplied text; no blanket reliability claim is made.
+
+The user explicitly authorized public publication of the first excerpt and the remaining supplied test responses. No test result may be replaced with an idealized answer or marked complete from an expected value alone.

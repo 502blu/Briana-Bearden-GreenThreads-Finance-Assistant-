@@ -1,10 +1,10 @@
 # Set up the Project and publish the repository
 
-**Status:** The public GitHub repository is https://github.com/502blu/Briana-Bearden-GreenThreads-Finance-Assistant-. Its files are published. The ChatGPT Project has not been created and fresh Project tests have not run. The available ChatGPT browser was signed out. Do not treat repository publication alone as completed assistant deployment.
+**Status:** The public GitHub repository is https://github.com/502blu/Briana-Bearden-GreenThreads-Finance-Assistant-. Its files are published. The user has created/configured the ChatGPT Project and supplied three regular-work and three challenge categories of actual responses. Finish by adding the short calculation-evidence rule, collecting its retest and completing the private-window access check. Evaluations are limited to the supplied material.
 
 ## Create your own ChatGPT Project
 
-1. Sign in to your campus ChatGPT Edu account. Create a Project named **Briana Bearden GreenThreads Denver Finance Review** from Projects in the sidebar. This is a Project, not a custom GPT.
+1. Sign in to your campus ChatGPT Edu account. Create a Project named **Briana Bearden GreenThreads Finance Assistant** from Projects in the sidebar. This is a Project, not a custom GPT.
 2. Open the project's more-options menu, then Project settings. Paste the complete contents of `instructions/PROJECT_INSTRUCTIONS.md` into Instructions and save.
 3. Upload `SOURCE_STATUS.md`, the CSVs and all files inside `knowledge/`. Also add `docs/DATA_DICTIONARY.md` and `docs/OPERATOR_GUIDE.md`. Keep README, test logs and reflection outside the knowledge set so they do not distract routine answers.
 4. Open a new project chat and ask the assistant to list the source filenames and explain any provenance limits. Confirm it identifies recovered CSVs rather than claiming originals are uploaded.
@@ -14,7 +14,7 @@ Project UI labels may vary with workspace settings. Official instructions: https
 
 ## Run and preserve real Project tests
 
-`tests/session-pilot-results.md` contains preparation-session responses; it is not evidence of Project installation. Start fresh chats in the new Project and run N1–N4 and A1–A5 from `tests/LIVE_PROJECT_TESTS.md`. Copy each complete response into `tests/live-results/` using its test ID. Record the visible model label, date, instructions version and knowledge-file list. Mark pass/fail against the expected behavior, record any fabrication verbatim, change the smallest relevant instruction and rerun failed tests plus N1 and N2. Retain both responses. Do not replace failed outputs with edited ideal answers.
+`tests/session-pilot-results.md` contains preparation-session responses, separate from the user-supplied live responses now in `tests/live-results/`. N1, N2, N3, A1, A2 and A3 have actual supplied evidence; N1 is partial. The remaining N4/A4/A5 prompts are additional tests, not claimed completed runs. Start fresh chats in the new Project and run N1–N4 and A1–A5 from `tests/LIVE_PROJECT_TESTS.md`. Copy each complete response into `tests/live-results/` using its test ID. Record the visible model label, date, instructions version and knowledge-file list. Mark pass/fail against the expected behavior, record any fabrication verbatim, change the smallest relevant instruction and rerun failed tests plus N1 and N2. Retain both responses. Do not replace failed outputs with edited ideal answers.
 
 ## Publish under your own GitHub account
 
