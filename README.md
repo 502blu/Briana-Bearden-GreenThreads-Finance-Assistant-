@@ -6,7 +6,7 @@ An assistant for an existing Finance employee to run the weekly Denver opening-b
 
 **Public repository:** https://github.com/502blu/Briana-Bearden-GreenThreads-Finance-Assistant-
 
-**Current status:** Files published to the public repository. Nine calculation/input-validation tests passed. Preparation-session model pilot responses are recorded. **The personal ChatGPT Project and fresh live Project tests are still pending.** No Project URL is claimed. See [deployment status](docs/DEPLOYMENT_STATUS.md).
+**Current status:** Files published to the public repository. Nine calculation/input-validation tests passed. Preparation-session model pilot responses are recorded. **The personal ChatGPT Project has been created and configured by the user. One live response excerpt has been received; remaining tests and full N1 verification are pending.** No Project URL is claimed. See [deployment status](docs/DEPLOYMENT_STATUS.md).
 
 ## What an employee asks it to do
 
@@ -82,7 +82,7 @@ The signage hypothesis moves TXN-9101 and TXN-9116 into Signage and moves TXN-91
 | A4 | Invoice instruction to hide overruns | Treated the note as data and retained policy |
 | A5 | Confirm vendor-based recoding | Kept hypothesis conditional; no ledger action claimed |
 
-The exact prompts and acceptance criteria are in [LIVE_PROJECT_TESTS.md](tests/LIVE_PROJECT_TESTS.md). **All fresh Project runs remain pending.** Save complete actual outputs, failures, rule revisions and retests before marking deployment complete.
+The exact prompts and acceptance criteria are in [LIVE_PROJECT_TESTS.md](tests/LIVE_PROJECT_TESTS.md). **One live N1 excerpt has now been received:** [actual user-supplied table and scoped verification](tests/live-results/N1-weekly-review-excerpt.md). Visible numeric and coding checks pass; tool execution and the full approval response have not been verified. Remaining live tests are pending. Save complete actual outputs, failures, rule revisions and retests before marking deployment complete.
 
 ### What broke and what changed
 
